@@ -16,7 +16,8 @@ This page is very important for people that are new using spigot plugins! Here y
 * A premium license of the plugin, you can get one buy buying the plugin [here](https://www.piconodev.tk/plugins/premium).
 
 **Tutorial:**
-1. Move the file of the plugin (its usually named PicoNightPvP-FREE-VERSION) to the folder plugins of the server root
-2. Start the server
-3. Go to the file configuration of the plugin and change the configuration `license` to the license
-4. Restart your server and change your configurations!
+1. Move the file of the plugin (its usually named plugin.jar) to the folder plugins of the server root
+2. If your file is named plugin.jar we recommend you to change it to PicoNightPvP-PREMIUM
+3. Start the server
+4. Go to the file configuration of the plugin and change the configuration `license` to the license
+5. Restart your server and change your configurations!
