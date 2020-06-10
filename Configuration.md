@@ -1,6 +1,6 @@
 Our plugin have multiple configurations that you can use, in this page you will be found all the configurations that you can change (free and premium) and what they do.
 
-## Free Configurations
+# Free Configurations
 ### Language Configuration
 The first free configuration that you will find is named "lang", here you can change the language of the plugin remember that the language files can be changed very easily!
 _Example:_ `lang: "en-GB"`
@@ -11,7 +11,7 @@ _Example:_ `pvp-worlds:`
   `- "PlotsWorld"`
 
 
-## Premium Configurations
+# Premium Configurations
 _Remember that all the FREE configurations exist in the premium configurations too._
 ### Block Commands Night/Day Configuration
 Here you will be able to change the commands that you want to be blocked at day/night (depends of where you are changing).
