@@ -11,7 +11,7 @@ This page is very important for people that are new using spigot plugins! Here y
 
 # Premium Version Installation
 **Requirements:**
-* Latest build of the plugin, that can be found [here](https://github.com/Picono435/PicoNightPvP/releases).
+* Latest build of the plugin, that can be found [here](https://www.piconodev.tk/plugins/premium).
 * A spigot or bukkit server already working
 * A premium license of the plugin, you can get one buy buying the plugin [here](https://www.piconodev.tk/plugins/premium).
 
