@@ -1,0 +1,3 @@
+Welcome to the PicoNightPvP wiki, here you will find everything you need to make our plugin work in your server!
+
+Let's start! The first thing you should do when you download/buy the plugin is go to our configuration file and change the pvp world, if you do not change the pvp world to the right name multiple errors will be found on console. You can see how to change the pvp world in the Configuration page!
