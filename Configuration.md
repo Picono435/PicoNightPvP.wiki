@@ -9,11 +9,8 @@ _Example:_
 **PvP worlds Configuration**
 In this configuration you will be able to add, edit and remove the world wich the plugin should control the pvp.
 _Example:_
-***
-
 `pvp-worlds:`
   `- "PlotsWorld"`
 
 
 ## Premium Configurations
-***
