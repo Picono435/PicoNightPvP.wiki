@@ -19,5 +19,5 @@ This page is very important for people that are new using spigot plugins! Here y
 1. Move the file of the plugin (its usually named plugin.jar) to the folder plugins of the server root
 2. If your file is named plugin.jar we recommend you to change it to PicoNightPvP-PREMIUM
 3. Start the server
-4. Go to the file configuration of the plugin and change the configuration `license` to the license
+4. Go to the file configuration of the plugin and change the configuration `license` to the license that you got.
 5. Restart your server and change your configurations!
