@@ -10,6 +10,10 @@ In this configuration you will be able to add, edit and remove the world wich th
 _Example:_ `pvp-worlds:`
   `- "PlotsWorld"`
 
+### Block PvP Night or Day
+With this configuration you will be able to change when is suppose the plugin to block the PvP, if its on day or night!
+_Example:_ `block-pvp-night: false`
+
 
 # Premium Configurations
 _Remember that all the FREE configurations exist in the premium configurations too._
@@ -22,3 +26,7 @@ _Example:_ `block-commands-day:`
 In this part of the config file you will be able to add commands that should be executed when the world goes night/day.
 _Example:_ `commands-night:`
   `- "tm abc &cThe PvP is now on"`
+
+### Block teleport in day/night
+In this part of the config file you will be able to block the teleport of people in night/day
+_Example:_ `allow-teleport-night: true`
