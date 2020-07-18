@@ -1,4 +1,4 @@
-![Plugin Logo](https://www.spigotmc.org/data/resource_icons/79/79135.jpg?1591196244)
+![Plugin Logo](https://cdn.glitch.com/e1d426f4-0bad-417f-acf7-313fb14fbf32%2Flogo-header.png?v=1590590415531)
 
   * [Home](https://github.com/Picono435/PicoNightPvP/wiki/Home)
   * [Installation](https://github.com/Picono435/PicoNightPvP/wiki/Installation)
