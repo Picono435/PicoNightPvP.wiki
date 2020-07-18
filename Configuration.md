@@ -16,7 +16,7 @@ _Example:_ `block-pvp-night: false`
 
 
 # Premium Configurations
-_Remember that all the FREE configurations exist in the premium configurations too._
+_Remember that all the FREE configurations exist in the premium version of the plugin too._
 ### Block Commands Night/Day Configuration
 Here you will be able to change the commands that you want to be blocked at day/night (depends of where you are changing).
 _Example:_ `block-commands-day:`
