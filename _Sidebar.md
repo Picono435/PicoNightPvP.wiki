@@ -5,4 +5,4 @@
   * [Configuration](https://github.com/Picono435/PicoNightPvP/wiki/Configuration)
     * [Premium Configuration](https://github.com/Picono435/PicoNightPvP/wiki/Configuration#free-configurations)
     * [Free Configuration](https://github.com/Picono435/PicoNightPvP/wiki/Configuration#premium-configurations)
-  * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+  * [Links & Informations](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Links-Informations)
