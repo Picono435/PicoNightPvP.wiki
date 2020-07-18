@@ -1,4 +1,4 @@
-![Plugin Logo](https://media.discordapp.net/attachments/701500458837082124/734000776963293214/piconodev.png?width=592&height=585)
+![Plugin Logo](https://media.discordapp.net/attachments/701500458837082124/734001075807453274/piconodev.png)
 
   * [Home](https://github.com/Picono435/PicoNightPvP/wiki/Home)
   * [Installation](https://github.com/Picono435/PicoNightPvP/wiki/Installation)
