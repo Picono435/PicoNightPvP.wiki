@@ -1,7 +1,7 @@
 In this page you will be able to see **all** the official pages of our plugin, pages that are not here is not recommended to **download any files**. 
 
   * [PiconoDev Website](https://www.piconodev.tk/)
-  * [Plugin Wiki](https://www.piconodev.tk/)
+  * [Plugin Wiki](https://github.com/Picono435/PicoNightPvP/wiki)
   * [Plugin Download Pages](https://www.spigotmc.org/resources/piconightpvp-free.79135/)
     * [SpigotMC - RECOMMENDED](https://www.spigotmc.org/resources/piconightpvp-free.79135/)
     * [GitHub Releases Page - RECOMMENDED](https://github.com/Picono435/PicoNightPvP/releases)
